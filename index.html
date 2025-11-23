@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Abandonment Analytics</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="modal-background-div" id="infoModal">
+      <div class="modal-dialog-div">
+        <p id="modalMessage">Information placeholder message.</p>
+        <button class="modal-close-btn" onclick="closeModal()">OK</button>
+      </div>
+    </div>
+
+    <div class="dashboard-container-div">
+      <div class="header-div">
+        <h1>Cart Abandonment Dashboard</h1>
+        <p>Analysis for the last 30 days. Focus on recovery opportunities.</p>
+      </div>
+
+      <div class="metrics-grid-div">
+        <div class="metric-card-div">
+          <div class="metric-label-div">Abandonment Rate</div>
+          <div class="metric-value-div">68.5%</div>
+          <div class="metric-change-div change-negative">
+            ↑ 1.2% vs last period
+          </div>
+        </div>
+
+        <div class="metric-card-div">
+          <div class="metric-label-div">Total Value Lost</div>
+          <div class="metric-value-div">$45,980</div>
+          <div class="metric-change-div change-negative">
+            ↑ $1,500 vs last period
+          </div>
+        </div>
+
+        <div class="metric-card-div">
+          <div class="metric-label-div">Recovery Rate</div>
+          <div class="metric-value-div blue">14.2%</div>
+          <div class="metric-change-div change-positive">
+            ↑ 0.5% vs last period
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-section-div">
+        <div class="chart-box-div">
+          <h4>Abandonment Trend (Last 7 Days)</h4>
+          <div class="chart-placeholder-div">
+            Graph placeholder: Rate of abandonment vs. time
+          </div>
+        </div>
+
+        <div class="chart-box-div">
+          <h4>Top 5 Abandoned Items</h4>
+          <div class="chart-placeholder-div">
+            Bar chart placeholder: Product Name vs. Count
+          </div>
+        </div>
+      </div>
+
+      <div class="list-title-div">
+        <h3>High-Value Abandoned Carts</h3>
+      </div>
+
+      <div class="list-container-div">
+        <div class="list-header-div">
+          <div class="col-user">User/Session ID</div>
+          <div class="col-value">Cart Value</div>
+          <div class="col-time">Time Since Abandonment</div>
+          <div class="col-action">Action</div>
+        </div>
+
+        <div class="list-row-div">
+          <div class="col-user" data-label="User">JaneDoe@example.com</div>
+          <div class="col-value" data-label="Value">$499.99</div>
+          <div class="col-time" data-label="Time">1 hour ago</div>
+          <div class="col-action" data-label="Action">
+            <button
+              class="cta-button"
+              onclick="showModal('Sending recovery email to Jane Doe.')"
+            >
+              Recover
+            </button>
+          </div>
+        </div>
+
+        <div class="list-row-div">
+          <div class="col-user" data-label="User">Session-835492</div>
+          <div class="col-value" data-label="Value">$125.50</div>
+          <div class="col-time" data-label="Time">3 hours ago</div>
+          <div class="col-action" data-label="Action">
+            <button
+              class="cta-button"
+              onclick="showModal('Marking Session 835492 for remarketing.')"
+            >
+              Recover
+            </button>
+          </div>
+        </div>
+
+        <div class="list-row-div">
+          <div class="col-user" data-label="User">M.Smith@mail.com</div>
+          <div class="col-value" data-label="Value">$95.00</div>
+          <div class="col-time" data-label="Time">1 day ago</div>
+          <div class="col-action" data-label="Action">
+            <button
+              class="cta-button"
+              onclick="showModal('Sending recovery email to M. Smith.')"
+            >
+              Recover
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="footer-div"
+        style="
+          text-align: center;
+          margin-top: 40px;
+          color: #aaa;
+          font-size: 0.9em;
+        "
+      >
+        &copy; 2025 E-commerce Analytics. Data simulation for demonstration.
+      </div>
+    </div>
+  </body>
+</html>
